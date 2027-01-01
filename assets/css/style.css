@@ -1,0 +1,63 @@
+:root {
+    --color-1: rgb(255, 128, 0);
+    --color-1-transparent: rgba(255, 128, 0, 0.2);
+    --color-2: #ffffff;
+    --font: "Verdana", sans-serif;
+}
+
+html, body {
+    font-family: var(--font);
+    font-size: max(1vw, 1.5vh);
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), var(--bg-img);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: var(--color-1);
+    background-color: var(--color-2);
+    font-size: 2rem;
+    margin: min(3vw, 15px) 0;
+    text-align: center;
+    padding: 1vw;
+}
+
+.index-title {
+    color: var(--color-2);
+    background-color: var(--color-1);
+}
+
+.full-sheet {
+    width: min(95vw, calc(80vh * 297 / 210));
+    aspect-ratio: 297 / 210;
+    background-size: cover;
+    margin: 0 auto;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.full-sheet a img {
+    display: block;
+    width: 100%;
+}
+
+.grid {
+    display: grid;
+    grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr;
+}
+
+.grid a {
+    display: block;
+}
+
+.grid a:hover, .grid a:active {
+    cursor: pointer;
+    background-color: var(--color-1-transparent);
+}

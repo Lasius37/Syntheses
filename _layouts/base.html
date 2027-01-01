@@ -4,8 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title }}</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+    {% include scripts.html %}
 </head>
-<body>
-    {{ content }}
+<body style="--bg-img: url('{{ '/assets/images/backgrounds/' | append: page.bg | relative_url }}');">
+    <header>
+        {% if page.name == "index.html" %}
+            {% include index-header.html %}
+        {% else %}
+            {% include header.html %}
+        {% endif %}
+    </header>
+
+    <main>
+        {{ content }}
+    </main>
+
+    <footer>
+        {% include footer.html %}
+    </footer>
 </body>
 </html>
