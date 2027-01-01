@@ -4,7 +4,7 @@ header {
 }
 
 h1 {
-    margin: min(3vw, 15px) auto;
+    margin: 0 auto 1.5vw auto;
     padding: 1vw 1.5vw;
     color: var(--color-1);
     font-size: 1.8rem;
