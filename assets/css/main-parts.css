@@ -55,7 +55,6 @@ img {
     justify-content: center;
     height: auto;
     aspect-ratio: 1 / 1;
-    color: var(--color-1);
     padding: 0.2vw 0.3vw;
     border-radius: 50%;
     background-color: var(--color-1);

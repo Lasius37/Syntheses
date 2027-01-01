@@ -53,8 +53,14 @@ section {
 }
 
 #image {
-    position: relative;
     flex: 2;
+}
+
+#image > div {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    margin: auto;
 }
 
 img {
@@ -73,13 +79,14 @@ img {
     padding: 0;
 }
 
-#image a.external {
+#image a {
+    display: flex;
     align-items: center;
     justify-content: center;
-    height: auto;
+    width: 2.5rem;
     aspect-ratio: 1 / 1;
-    color: var(--color-1);
-    padding: 0.2vw 0.3vw;
+    padding: 0;
+    box-sizing: border-box;
     border-radius: 50%;
     background-color: var(--color-1);
     border: 2px solid var(--color-1);
@@ -92,11 +99,6 @@ img {
 
 #image a:hover, #image a:active {
     background-color: var(--color-1-transparent);
-}
-
-#image a.external:hover, #image a.external:active {
-    background-color: var(--color-2);
-    color: var(--color-1);
 }
 
 #comment {
@@ -120,4 +122,11 @@ img {
     line-height: 1.5rem;
     text-indent: 1rem;
     text-align: justify;
+}
+
+
+@media screen and (aspect-ratio < 1/1) {
+    main {
+        flex-direction: column;
+    }
 }
