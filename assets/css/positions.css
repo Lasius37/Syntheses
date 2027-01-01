@@ -1,4 +1,45 @@
-.classification#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+/* Les besoins des êtres vivants ------------------------------------------------------------------------------ */
+.besoins#vegetaux {top: 5%; left: 18%; width: 27%; height: 90%;}
+.besoins#effort {top: 31%; right: 0;}
+.besoins#evolution {bottom: 0; left: 22%;}
+
+.besoins#photosynthese {top: 21%; left: 4%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#animaux {top: 5%; left: 46%; width: 35%; height: 55%;}
+.besoins#regimes {top: 61%; left: 47%; width: 19%; height: 25%;}
+.besoins#respiration {top: 9%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#digestion {top: 35.5%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#absorption {top: 61%; left: 66.25%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+
+
+
+
+
+
+/* Corps humain et effort ------------------------------------------------------------------------------------- */
+.effort#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+/* Le maintien des espèces dans leur milieu ------------------------------------------------------------------- */
+.maintien#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+/* L'Évolution ------------------------------------------------------------------------------------------------ */
+.evolution#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+/* La planète Terre et son exploitation ----------------------------------------------------------------------- */
+.ressources#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+/* La procréation humaine ------------------------------------------------------------------------------------- */
+.procreation#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+/* Les microorganismes ---------------------------------------------------------------------------------------- */
+.microorganismes#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+/* La gestion des risques naturels ---------------------------------------------------------------------------- */
+.risques#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+
+
+/* La classification des êtres vivants ------------------------------------------------------------------------ */
+.classification#exemple {top: 0; left: 0; width: 100%; height: 100%;}
 .classification#evolution {bottom: 0; right: 0;}
 
 .classification#arbre {bottom: 0; right: 0;}

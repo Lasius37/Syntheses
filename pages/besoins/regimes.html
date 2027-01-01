@@ -1,0 +1,30 @@
+---
+layout: base
+bg: besoins.jpg
+type: std-parts
+parent: besoins
+title: Les régimes alimentaires
+---
+
+<section id="image">
+    <div>
+        <img src="{{ '/assets/images/besoins/regimes.png' | relative_url }}" alt="">
+
+        <a class="besoins"
+           id="animaux"
+           href="{{ 'pages/besoins/animaux.html' | relative_url }}"
+           data-tooltip="">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+    </div>
+</section>
+
+<section id="comment">
+    <h2>{{ page.title }}</h2>
+    <p>Les Mammifères ont une dentition différente selon leur régime alimentaire :</p>
+    <ul>
+        <li>les <strong>carnivores</strong> ont des canines très développées et des molaires tranchantes,</li>
+        <li>les <strong>omnivores</strong> ont une dentition intermédiaire,</li>
+        <li>les <strong>herbivores</strong> ont des canines réduites (voire abentes) et des molaires plates.</li>
+    </ul>
+</section>

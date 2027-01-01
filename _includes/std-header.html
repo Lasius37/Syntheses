@@ -2,7 +2,7 @@
     <a href="{{ 'index.html' | relative_url }}">
         <i class="bi bi-house"></i>
     </a>
-    <a href="{{ '/pages/classification.html' | relative_url }}">
+    <a href="{{ '/pages/' | append: page.parent | append: '.html' | relative_url }}">
         <i class="bi bi-arrow-left"></i>
     </a>
 </nav>
