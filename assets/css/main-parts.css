@@ -36,6 +36,7 @@ section {
     border: 1px solid black;
     background-color: white;
     position: relative;
+    border-radius: 0.5vw;
 }
 
 img {
@@ -43,16 +44,34 @@ img {
     width: 100%;
 }
 
-.links * {
+.links > * {
     position: absolute;
     margin: 0;
     padding: 0;
-    border: 1px solid red;
 }
 
 .links a.external {
-    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    aspect-ratio: 1 / 1;
     color: var(--color-1);
-    padding: 0.2vw;
+    padding: 0.2vw 0.3vw;
     border-radius: 50%;
+    background-color: var(--color-1);
+    border: 2px solid var(--color-1);
+    color: var(--color-2);
+}
+
+.links a i {
+    font-size: 1.5rem;
+}
+
+.links a:hover, .links a:active {
+    background-color: var(--color-1-transparent);
+}
+
+.links a.external:hover, .links a.external:active {
+    background-color: var(--color-2);
+    color: var(--color-1);
 }
