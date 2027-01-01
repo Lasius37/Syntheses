@@ -28,13 +28,15 @@ header nav {
     transform: translateY(-50%);
 }
 
-header nav a {
+header nav a, header nav button {
     color: var(--color-1);
     padding: 0.2vw 0.3vw;
     border-radius: 0.5vw;
+    border: none;
+    background-color: none;
 }
 
-header nav a:hover, header nav a:active {
+header nav a:hover, header nav a:active, header nav button:hover, header nav button:active {
     background-color: var(--color-1);
     color: var(--color-2);
 }
@@ -62,7 +64,7 @@ img {
     border-radius: inherit;
 }
 
-.comment {
+#comment-modal {
     width: 70vw;
     max-width: 800px;
     max-height: 80vh;
@@ -74,11 +76,11 @@ img {
     overflow: auto;
 }
 
-.comment::backdrop {
+#comment-modal::backdrop {
     background-color: rgba(0, 0, 0, 0.7);
 }
 
-.comment h2 {
+#comment-modal h2 {
     text-align: center;
     color: var(--color-1);
     border-bottom: 2px solid black;
