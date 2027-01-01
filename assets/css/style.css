@@ -1,6 +1,7 @@
 :root {
     --color-1: rgb(255, 128, 0);
     --color-1-transparent: rgba(255, 128, 0, 0.2);
+    --color-1-transp: rgba(255, 128, 0, 0.7);
     --color-2: #ffffff;
     --font: "Verdana", sans-serif;
 }
@@ -10,6 +11,7 @@ html, body {
     font-size: max(1vw, 1.5vh);
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {

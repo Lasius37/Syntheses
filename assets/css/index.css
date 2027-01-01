@@ -1,18 +1,15 @@
 h1 {
-    color: var(--color-1);
-    background-color: var(--color-2);
+    color: var(--color-2);
+    background-color: var(--color-1-transp);
     font-size: 2rem;
     margin: min(3vw, 15px) 0;
-    text-align: center;
     padding: 1vw;
-    color: var(--color-2);
-    background-color: var(--color-1);
+    text-align: center;
 }
 
 .grid {
     width: min(95vw, calc(80vh * 297 / 210));
     aspect-ratio: 297 / 210;
-    background-size: cover;
     margin: 0 auto;
     border: 1px solid black;
     background-color: white;

@@ -1,19 +1,58 @@
-#header-content {
-    display: flex;
-    background-color: red;
-}
-/*
-h1 {
-    color: var(--color-2);
-    background-color: var(--color-1);
-    font-size: 2rem;
-    margin: min(3vw, 15px) 0;
-    text-align: center;
-    padding: 1vw;
-    color: var(--color-2);
-    background-color: var(--color-1);
+header {
+    position: relative;
+    background-color: var(--color-2);
 }
 
 h1 {
-    color: red;
+    margin: min(3vw, 15px) auto;
+    padding: 1vw 1.5vw;
+    color: var(--color-1);
+    font-size: 1.8rem;
+    text-align: center;
+    width: fit-content;
+    border-radius: 0.5vw;
+}
+
+header a {
+    position: absolute;
+    font-size: 1.8rem;
+    color: var(--color-1);
+    padding: 0.15vw 0.3vw;
+    border-radius: 0.5vw;
+    top: 50%;
+    left: 2vw;
+    transform: translateY(-50%);
+}
+
+a:hover, a:active {
+    background-color: var(--color-1);
+    color: var(--color-2);
+}
+
+section {
+    width: min(95vw, calc(80vh * 297 / 210));
+    aspect-ratio: 297 / 210;
+    margin: 0 auto;
+    border: 1px solid black;
+    background-color: white;
+    position: relative;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+.links * {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    border: 1px solid red;
+}
+
+.links a.external {
+    font-size: 1.5rem;
+    color: var(--color-1);
+    padding: 0.2vw;
+    border-radius: 50%;
 }
