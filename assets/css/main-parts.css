@@ -1,0 +1,19 @@
+#header-content {
+    display: flex;
+    background-color: red;
+}
+/*
+h1 {
+    color: var(--color-2);
+    background-color: var(--color-1);
+    font-size: 2rem;
+    margin: min(3vw, 15px) 0;
+    text-align: center;
+    padding: 1vw;
+    color: var(--color-2);
+    background-color: var(--color-1);
+}
+
+h1 {
+    color: red;
+}

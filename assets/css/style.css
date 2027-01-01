@@ -20,44 +20,33 @@ body {
     background-attachment: fixed;
 }
 
-h1 {
-    color: var(--color-1);
-    background-color: var(--color-2);
-    font-size: 2rem;
-    margin: min(3vw, 15px) 0;
+[data-tooltip] {
+    position: relative;
+}
+
+[data-tooltip]::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 0.8vh 0.8vw;
+    border-radius: 0.5vw;
     text-align: center;
-    padding: 1vw;
+    width: 70%;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s;
+    pointer-events: none;
+    z-index: 10;
 }
 
-.index-title {
-    color: var(--color-2);
-    background-color: var(--color-1);
-}
-
-.full-sheet {
-    width: min(95vw, calc(80vh * 297 / 210));
-    aspect-ratio: 297 / 210;
-    background-size: cover;
-    margin: 0 auto;
-    border: 1px solid black;
-    background-color: white;
-}
-
-.full-sheet a img {
-    display: block;
-    width: 100%;
-}
-
-.grid {
-    display: grid;
-    grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr;
-}
-
-.grid a {
-    display: block;
-}
-
-.grid a:hover, .grid a:active {
-    cursor: pointer;
-    background-color: var(--color-1-transparent);
+[data-tooltip]:hover::after,
+[data-tooltip]:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
 }
