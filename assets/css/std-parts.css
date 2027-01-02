@@ -25,17 +25,6 @@ header nav > * {
     box-sizing: border-box;
 }
 
-header nav a, header nav button {
-    color: var(--color-1);
-    padding: 0.2vw 0.3vw;
-    border-radius: 0.5vw;
-}
-
-header nav a:hover, header nav a:active, header nav button:hover, header nav button:active {
-    background-color: var(--color-1-transparent);
-    color: var(--color-1);
-}
-
 main {
     display: flex;
     justify-content: space-between;
@@ -50,6 +39,7 @@ section {
     margin: 0 auto;
     background-color: white;
     border-radius: 0.5vw;
+    box-sizing: border-box;
 }
 
 #image {
@@ -71,35 +61,6 @@ img {
     height: auto;
     border-radius: inherit;
     margin: auto;
-}
-
-#image div a {
-    position: absolute;
-    margin: 0;
-    padding: 0;
-}
-
-#image a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.5rem;
-    aspect-ratio: 1 / 1;
-    padding: 0;
-    box-sizing: border-box;
-    border-radius: 50%;
-    background-color: var(--color-1);
-    border: 2px solid var(--color-1);
-    color: var(--color-2);
-}
-
-#image a i {
-    font-size: 1.5rem;
-}
-
-#image a:hover, #image a:active {
-    background-color: var(--color-1-transparent);
-    color: var(--color-1);
 }
 
 #comment {
@@ -134,7 +95,6 @@ img {
     min-width: 250px;
 }
 
-
 @media screen and (aspect-ratio < 1/1) {
     main {
         flex-direction: column;
@@ -143,6 +103,5 @@ img {
     main > section {
         width: 100%;
         max-width: 100%;
-        box-sizing: border-box;
     }
 }

@@ -17,16 +17,7 @@ h1 {
     grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr;
 }
 
-.grid a {
-    display: block;
-}
-
-.grid a img {
+.grid img {
     display: block;
     width: 100%;
-}
-
-.grid a:hover, .grid a:active {
-    cursor: pointer;
-    background-color: var(--color-1-transparent);
 }

@@ -1,22 +1,21 @@
-/* Les besoins des êtres vivants ------------------------------------------------------------------------------ */
-.besoins#vegetaux {top: 5%; left: 18%; width: 27%; height: 90%;}
-.besoins#effort {top: 31%; right: 0;}
-.besoins#evolution {bottom: 0; left: 22%;}
-
-.besoins#photosynthese {top: 21%; left: 4%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.besoins#animaux {top: 5%; left: 46%; width: 35%; height: 55%;}
-.besoins#regimes {top: 61%; left: 47%; width: 19%; height: 25%;}
-.besoins#respiration {top: 9%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.besoins#digestion {top: 35.5%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.besoins#absorption {top: 61%; left: 66.25%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-
-
-
-
-
-
 /* Corps humain et effort ------------------------------------------------------------------------------------- */
-.effort#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#besoins {top: 0; bottom: 0}
+
+.effort#trajet {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#snc {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#neurones {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#synapse {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#s-locomoteur {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#adaptations {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#performances {top: 0; bottom: 0; width: 100%; height: 100%;}
+
+
+
+
+
+
+
+
 
 /* Le maintien des espèces dans leur milieu ------------------------------------------------------------------- */
 .maintien#example {top: 0; bottom: 0; width: 100%; height: 100%;}
@@ -43,3 +42,35 @@
 .classification#evolution {bottom: 0; right: 0;}
 
 .classification#arbre {bottom: 0; right: 0;}
+
+/* Les besoins des êtres vivants ------------------------------------------------------------------------------ */
+.besoins#effort {top: 31%; right: 0;}
+.besoins#evolution {bottom: 0; left: 22%;}
+
+.besoins#vegetaux {top: 5%; left: 18%; width: 27%; height: 90%}
+.besoins#photosynthese {top: 21%; left: 4%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#animaux {top: 5%; left: 46%; width: 35%; height: 55%;}
+.besoins#regimes {top: 61%; left: 47%; width: 19%; height: 25%;}
+.besoins#respiration {top: 9%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#digestion {top: 35.5%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#absorption {top: 61%; left: 66.25%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+
+.photosynthese#vegetaux {top: 5%; right: 5%;}
+
+.vegetaux#photosynthese {top: 23%; left: 48%;}
+.vegetaux#arbre {bottom: 5%; left: 15%;}
+
+.animaux#digestion {top: 25%; right: 10%;}
+.animaux#absorption {top: 52%; right: 19%;}
+.animaux#respiration {top: 28%; right: 35%;}
+.animaux#arbre {bottom: 5%; left: 5%;}
+.animaux#regimes {top: 7%; right: 23%;}
+
+.regimes#animaux {top: 5%; right: 15%;}
+
+.respiration#animaux {top: 5%; left: 5%;}
+
+.digestion#animaux {top: 5%; right: 5%;}
+
+.absorption#animaux {top: 5%; right: 46%;}
+

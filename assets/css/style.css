@@ -38,6 +38,7 @@ body {
     padding: 0.8vh 0.8vw;
     border-radius: 0.5vw;
     text-align: center;
+    font-size: 1rem;
 
     opacity: 0;
     visibility: hidden;
@@ -57,4 +58,49 @@ button {
     border: none;
     color: var(--color-1);
     cursor: pointer;
+}
+
+.menu {
+    font-size: 2rem;
+    color: var(--color-1);
+    border-radius: 0.5vw;
+    aspect-ratio: 1 / 1;
+}
+
+.menu:hover, .menu:active {
+    background-color: var(--color-1-transparent);
+}
+
+.zone {
+    background-color: none;
+}
+
+.zone:hover, .zone:active {
+    cursor: pointer;
+    background-color: var(--color-1-transparent);
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-1);
+    border: 0.15rem solid var(--color-1);
+    color: var(--color-2);
+    font-size: 1.5rem;
+    border-radius: 50%;
+    width: 2.3rem;
+    aspect-ratio: 1 / 1;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    position: absolute;
+}
+
+.btn:hover, .btn:active {
+    cursor: pointer;
+    background-color: var(--color-2);
+    color: var(--color-1);
 }

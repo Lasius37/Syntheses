@@ -15,7 +15,6 @@ h1 {
 
 header a {
     position: absolute;
-    font-size: 1.8rem;
     color: var(--color-1);
     padding: 0.15vw 0.3vw;
     border-radius: 0.5vw;
@@ -24,16 +23,10 @@ header a {
     transform: translateY(-50%);
 }
 
-a:hover, a:active {
-    background-color: var(--color-1-transparent);
-    color: var(--color-1);
-}
-
 section {
     width: min(95vw, calc(80vh * 297 / 210));
     aspect-ratio: 297 / 210;
     margin: 0 auto;
-    border: 1px solid black;
     background-color: white;
     position: relative;
     border-radius: 0.5vw;
@@ -50,28 +43,12 @@ img {
     padding: 0;
 }
 
-.links a.external {
-    align-items: center;
-    justify-content: center;
-    height: auto;
-    aspect-ratio: 1 / 1;
-    padding: 0.2vw 0.3vw;
-    border-radius: 50%;
-    background-color: var(--color-1);
-    border: 2px solid var(--color-1);
-    color: var(--color-2);
-}
-
-.links a i {
-    font-size: 1.5rem;
-}
-
 [data-tooltip]::after {
     content: attr(data-tooltip);
     min-width: 250px;
 }
 
-.external[data-tooltip]::after {
+.btn[data-tooltip]::after {
     position: absolute;
     top: 0;
     left: 50%;
