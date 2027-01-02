@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }}</title>
+    <title>{{ page.title | replace: '<br>', '' | strip_html }}</title>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/' | append: page.type | append: '.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/positions/' | append: page.positions | append: '.css' | relative_url }}">
+    {% if page.positions %}
+        <link rel="stylesheet" href="{{ '/assets/css/positions/' | append: page.positions | append: '.css' | relative_url }}">
+    {% endif %}
 
     {% include scripts.html %}
 </head>
