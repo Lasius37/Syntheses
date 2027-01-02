@@ -9,12 +9,7 @@
 .ressources#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 /* La procréation humaine ------------------------------------------------------------------------------------- */
-.procreation#pere {bottom: 4.5%; left: 3.25%; width: 43%; height: 54%;
-                   clip-path: polygon(0% 0%, 60% 0%, 100% 73%, 60% 100%, 0% 100%);}
-.procreation#mere {top: 4.5%; left: 30%; width: 37%; height: 76%;
-                   clip-path: polygon(0% 0%, 100% 0%, 100% 78%, 47% 100%, 0% 48%);}
-.procreation#enfant {bottom: 4.5%; right: 3.25%; width: 65.5%; height: 30%;
-                     clip-path: polygon(55% 0%, 100% 0%, 100% 100%, 0% 100%);}
+
 
 
 
@@ -27,74 +22,9 @@
 
 
 /* La classification des êtres vivants ------------------------------------------------------------------------ */
-.classification#exemple {top: 0; left: 0; width: 100%; height: 100%;}
-.classification#evolution {bottom: 0; right: 0;}
 
-.classification#arbre {bottom: 0; right: 0;}
 
 /* Les besoins des êtres vivants ------------------------------------------------------------------------------ */
-.besoins#effort {top: 31%; right: 0;}
-.besoins#evolution {bottom: 0; left: 22%;}
 
-.besoins#vegetaux {top: 5%; left: 18%; width: 27%; height: 90%}
-.besoins#photosynthese {top: 21%; left: 4%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.besoins#animaux {top: 5%; left: 46%; width: 35%; height: 55%;}
-.besoins#regimes {top: 61%; left: 47%; width: 19%; height: 25%;}
-.besoins#respiration {top: 9%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.besoins#digestion {top: 35.5%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.besoins#absorption {top: 61%; left: 66.25%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-
-.photosynthese#vegetaux {top: 5%; right: 5%;}
-
-.vegetaux#photosynthese {top: 23%; left: 48%;}
-.vegetaux#arbre {bottom: 5%; left: 15%;}
-
-.animaux#digestion {top: 25%; right: 10%;}
-.animaux#absorption {top: 52%; right: 19%;}
-.animaux#respiration {top: 28%; right: 35%;}
-.animaux#arbre {bottom: 5%; left: 5%;}
-.animaux#regimes {top: 7%; right: 23%;}
-
-.regimes#animaux {top: 5%; right: 15%;}
-
-.respiration#animaux {top: 5%; left: 5%;}
-.respiration#s-locomoteur {bottom: 8%; right: 40%;}
-
-.digestion#animaux {top: 5%; right: 5%;}
-
-.absorption#animaux {top: 5%; right: 46%;}
 
 /* Corps humain et effort ------------------------------------------------------------------------------------- */
-.effort#besoins {top: 33%; left: 0;}
-
-.effort#trajet {top: 4.5%; left: 3.25%; width: 38%; height: 36%;}
-.effort#snc {top: 13%; left: 42%; width: 20%; height: 22%;}
-.effort#neurones {top: 9%; right: 22%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.effort#synapse {top: 9%; right: 4.5%; width: 15%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
-.effort#s-locomoteur {top: 42%; left: 3.25%; width: 29.5%; height: 22.5%;}
-.effort#adaptations {bottom: 4.5%; left: 3.25%; width: 52.5%; height: 29%;}
-.effort#performances {bottom: 4.5%; right: 3.25%; width: 38.5%; height: 53%;}
-
-.trajet#snc {top: 17%; right: 20%;}
-.trajet#s-locomoteur {bottom: 10%; right: 30%;}
-
-.snc#trajet {top: 40%; left: 10%;}
-.snc#neurones {top: 45%; left: 60%;}
-
-.neurones#snc {top: 20%; left: 10%;}
-.neurones#synapse {top: 48%; left: 35%;}
-
-.synapse#neurones {top: 30%; left: 40%;}
-.synapse#performances {bottom: 25%; right: 15%;}
-
-.s-locomoteur#respiration {top: 40%; left: 30%;}
-.s-locomoteur#trajet {top: 5%; left: 15%;}
-.s-locomoteur#performances {bottom: 5%; right: 5%;}
-.s-locomoteur#adaptations {bottom: 5%; left: 50%;}
-
-.adaptations#s-locomoteur {top: 10%; left: 10%;}
-.adaptations#performances {top: 40%; right: 5%;}
-
-.performances#synapse {top: 5%; right: 15%;}
-.performances#s-locomoteur {bottom: 15%; left: 5%;}
-.performances#adaptations {bottom: 5%; left: 5%;}

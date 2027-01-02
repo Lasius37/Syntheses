@@ -1,0 +1,6 @@
+.procreation#pere {bottom: 4.5%; left: 3.25%; width: 43%; height: 54%;
+                   clip-path: polygon(0% 0%, 60% 0%, 100% 73%, 60% 100%, 0% 100%);}
+.procreation#mere {top: 4.5%; left: 30%; width: 37%; height: 76%;
+                   clip-path: polygon(0% 0%, 100% 0%, 100% 78%, 47% 100%, 0% 48%);}
+.procreation#enfant {bottom: 4.5%; right: 3.25%; width: 65.5%; height: 30%;
+                     clip-path: polygon(55% 0%, 100% 0%, 100% 100%, 0% 100%);}

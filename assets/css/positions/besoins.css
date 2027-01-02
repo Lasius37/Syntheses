@@ -1,0 +1,30 @@
+.besoins#effort {top: 31%; right: 0;}
+.besoins#evolution {bottom: 0; left: 22%;}
+
+.besoins#vegetaux {top: 5%; left: 18%; width: 27%; height: 90%}
+.besoins#photosynthese {top: 21%; left: 4%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#animaux {top: 5%; left: 46%; width: 35%; height: 55%;}
+.besoins#regimes {top: 61%; left: 47%; width: 19%; height: 25%;}
+.besoins#respiration {top: 9%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#digestion {top: 35.5%; left: 81.5%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.besoins#absorption {top: 61%; left: 66.25%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+
+.photosynthese#vegetaux {top: 5%; right: 5%;}
+
+.vegetaux#photosynthese {top: 23%; left: 48%;}
+.vegetaux#arbre {bottom: 5%; left: 15%;}
+
+.animaux#digestion {top: 25%; right: 10%;}
+.animaux#absorption {top: 52%; right: 19%;}
+.animaux#respiration {top: 28%; right: 35%;}
+.animaux#arbre {bottom: 5%; left: 5%;}
+.animaux#regimes {top: 7%; right: 23%;}
+
+.regimes#animaux {top: 5%; right: 15%;}
+
+.respiration#animaux {top: 5%; left: 5%;}
+.respiration#s-locomoteur {bottom: 8%; right: 40%;}
+
+.digestion#animaux {top: 5%; right: 5%;}
+
+.absorption#animaux {top: 5%; right: 46%;}
