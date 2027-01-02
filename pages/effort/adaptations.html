@@ -1,0 +1,35 @@
+---
+layout: base
+bg: effort.jpg
+type: std-parts
+parent: effort
+title: Les adaptations de l'organisme à l'effort
+---
+
+<section id="image">
+    <div>
+        <img src="{{ '/assets/images/effort/adaptations.png' | relative_url }}" alt="">
+
+        <a class="adaptations btn"
+           id="s-locomoteur"
+           href="{{ 'pages/effort/s-locomoteur.html' | relative_url }}"
+           data-tooltip="l'organisme est capable de ces adaptations lorsque le système locomoteur fonctionne de façon plus intense">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+        <a class="adaptations btn"
+           id="performances"
+           href="{{ 'pages/effort/performances.html' | relative_url }}"
+           data-tooltip="le rythme cardiaque et le rythme respiratoire peuvent être travaillés en vue d'une amélioration des performances">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+    </div>
+</section>
+
+<section id="comment">
+    <h2>{{ page.title }}</h2>
+    <p>
+        Lors d'un <strong>effort</strong>, même localisé, des paramètres de l'organisme entier changent : la
+        <strong>température corporelle</strong> augmente, le <strong>rythme cardiaque</strong> accélère et le
+        <strong>rythme respiratoire</strong> accélère.
+    </p>
+</section>

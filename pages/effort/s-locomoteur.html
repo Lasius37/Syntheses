@@ -1,0 +1,48 @@
+---
+layout: base
+bg: effort.jpg
+type: std-parts
+parent: effort
+title: Le système locomoteur
+---
+
+<section id="image">
+    <div>
+        <img src="{{ '/assets/images/effort/s-locomoteur.png' | relative_url }}" alt="">
+
+        <a class="s-locomoteur btn"
+           id="trajet"
+           href="{{ 'pages/effort/trajet.html' | relative_url }}"
+           data-tooltip="La bonne coordination des gestes est assurée par la commande des mouvements">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+        <a class="s-locomoteur btn"
+           id="adaptations"
+           href="{{ 'pages/effort/adaptations.html' | relative_url }}"
+           data-tooltip="quand les mouvements sont plus intenses, l'organisme est capable d'adaptation à l'effort">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+        <a class="s-locomoteur btn"
+           id="performances"
+           href="{{ 'pages/effort/performances.html' | relative_url }}"
+           data-tooltip="avec de l'entraînement, on peut noter une amélioration des performances">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+
+        <a class="s-locomoteur btn"
+           id="respiration"
+           href="{{ 'pages/besoins/respiration.html' | relative_url }}"
+           data-tooltip="La contraction des muscles nécessite de l'énergie fournie par la respiration cellulaire">
+            <i class="bi bi-link-45deg"></i>
+        </a>
+    </div>
+</section>
+
+<section id="comment">
+    <h2>{{ page.title }}</h2>
+    <p>
+        Lorsque les <strong>muscles</strong> se <strong>contractent</strong>, ils <strong>tirent</strong> sur les
+        <strong>os</strong> auxquels ils sont attachés. Cela déclenche un <strong>mouvement</strong> : une
+        <strong>flexion</strong> ou une <strong>extension</strong> selon le cas.
+    </p>
+</section>

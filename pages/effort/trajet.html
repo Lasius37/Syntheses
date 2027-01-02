@@ -1,0 +1,38 @@
+---
+layout: base
+bg: effort.jpg
+type: std-parts
+parent: effort
+title: "La commandes des mouvements :<br>le trajet du message nerveux"
+---
+
+<section id="image">
+    <div>
+        <img src="{{ '/assets/images/effort/trajet.png' | relative_url }}" alt="">
+
+        <a class="trajet btn"
+           id="s-locomoteur"
+           href="{{ 'pages/effort/s-locomoteur.html' | relative_url }}"
+           data-tooltip="ce mécanisme permet de commander le système locomoteur">
+            <i class="bi bi-link-45deg"></i>
+        <a class="trajet btn"
+           id="snc"
+           href="{{ 'pages/effort/snc.html' | relative_url }}"
+           data-tooltip="l'intégration se passe dans le système nerveux central">
+            <i class="bi bi-zoom-in"></i>
+        </a>
+        </a>
+    </div>
+</section>
+
+<section id="comment">
+    <h2>{{ page.title }}</h2>
+    <p>
+        Lorsqu'un <strong>organe des sens</strong> (ici, l'œil) capte un <strong>paramètre</strong> de notre
+        environnement (ici, un ballon arrive), il envoie un <strong>message sensoriel</strong> par des
+        <strong>nerfs</strong>. Ce message parvient au <strong>système nerveux central</strong> (ici, le cerveau),
+        où a lieu l'<strong>intégration</strong> du message. Il élabore en réponse un <strong>message moteur</strong>,
+        qui est transmis par les nerfs jusqu'aux <strong>organes ciblés</strong> (ici, les muscles du bras).
+        Ils agissent alors de façon <strong>adaptée</strong> (ici, bouger le bras pour attraper le ballon).
+    </p>
+</section>

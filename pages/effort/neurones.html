@@ -1,0 +1,36 @@
+---
+layout: base
+bg: effort.jpg
+type: std-parts
+parent: effort
+title: "La commande des mouvements :<br>les neurones"
+---
+
+<section id="image">
+    <div>
+        <img src="{{ '/assets/images/effort/neurones.png' | relative_url }}" alt="">
+
+        <a class="neurones btn"
+           id="snc"
+           href="{{ 'pages/effort/snc.html' | relative_url }}"
+           data-tooltip="le réseau de neurones constitue l'essentiel du système nerveux central">
+            <i class="bi bi-zoom-out"></i>
+        </a>
+        <a class="neurones btn"
+           id="synapse"
+           href="{{ 'pages/effort/synapse.html' | relative_url }}"
+           data-tooltip="les neurones communiquent entre eux au niveau des synapses">
+            <i class="bi bi-zoom-in"></i>
+        </a>
+    </div>
+</section>
+
+<section id="comment">
+    <h2>{{ page.title }}</h2>
+    <p>
+        Les différentes parties du système nerveux <strong>communiquent</strong> entre elles grâce à des
+        <strong>neurones</strong>. Ce sont des cellules de taille variable. Organisés en <strong>réseau</strong>,
+        ils communiquent en permanence. De cette façon, l'organisme <strong>réagit</strong> de la façon la plus
+        <strong>adaptée</strong> possible aux <strong>situations</strong> auxquelles il est confronté.
+    </p>
+</section>

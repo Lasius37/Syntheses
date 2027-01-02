@@ -1,39 +1,55 @@
 /* Corps humain et effort ------------------------------------------------------------------------------------- */
-.effort#besoins {top: 0; bottom: 0}
+.effort#besoins {top: 33%; left: 0;}
 
-.effort#trajet {top: 0; bottom: 0; width: 100%; height: 100%;}
-.effort#snc {top: 0; bottom: 0; width: 100%; height: 100%;}
-.effort#neurones {top: 0; bottom: 0; width: 100%; height: 100%;}
-.effort#synapse {top: 0; bottom: 0; width: 100%; height: 100%;}
-.effort#s-locomoteur {top: 0; bottom: 0; width: 100%; height: 100%;}
-.effort#adaptations {top: 0; bottom: 0; width: 100%; height: 100%;}
-.effort#performances {top: 0; bottom: 0; width: 100%; height: 100%;}
+.effort#trajet {top: 4.5%; left: 3.25%; width: 38%; height: 36%;}
+.effort#snc {top: 13%; left: 42%; width: 20%; height: 22%;}
+.effort#neurones {top: 9%; right: 22%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.effort#synapse {top: 9%; right: 4.5%; width: 15%; width: 14%; aspect-ratio: 1 / 1; border-radius: 50%;}
+.effort#s-locomoteur {top: 42%; left: 3.25%; width: 29.5%; height: 22.5%;}
+.effort#adaptations {bottom: 4.5%; left: 3.25%; width: 52.5%; height: 29%;}
+.effort#performances {bottom: 4.5%; right: 3.25%; width: 38.5%; height: 53%;}
 
+.trajet#snc {top: 17%; right: 20%;}
+.trajet#s-locomoteur {bottom: 10%; right: 30%;}
 
+.snc#trajet {top: 40%; left: 10%;}
+.snc#neurones {top: 45%; left: 60%;}
 
+.neurones#snc {top: 20%; left: 10%;}
+.neurones#synapse {top: 48%; left: 35%;}
 
+.synapse#neurones {top: 30%; left: 40%;}
+.synapse#performances {bottom: 25%; right: 15%;}
 
+.s-locomoteur#respiration {top: 40%; left: 30%;}
+.s-locomoteur#trajet {top: 5%; left: 15%;}
+.s-locomoteur#performances {bottom: 5%; right: 5%;}
+.s-locomoteur#adaptations {bottom: 5%; left: 50%;}
 
+.adaptations#s-locomoteur {top: 10%; left: 10%;}
+.adaptations#performances {top: 40%; right: 5%;}
 
-
+.performances#synapse {top: 5%; right: 15%;}
+.performances#s-locomoteur {bottom: 15%; left: 5%;}
+.performances#adaptations {bottom: 5%; left: 5%;}
 
 /* Le maintien des espèces dans leur milieu ------------------------------------------------------------------- */
-.maintien#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.maintien#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 /* L'Évolution ------------------------------------------------------------------------------------------------ */
-.evolution#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.evolution#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 /* La planète Terre et son exploitation ----------------------------------------------------------------------- */
-.ressources#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.ressources#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 /* La procréation humaine ------------------------------------------------------------------------------------- */
-.procreation#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.procreation#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 /* Les microorganismes ---------------------------------------------------------------------------------------- */
-.microorganismes#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.microorganismes#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 /* La gestion des risques naturels ---------------------------------------------------------------------------- */
-.risques#example {top: 0; bottom: 0; width: 100%; height: 100%;}
+.risques#example {top: 0; left: 0; width: 100%; height: 100%;}
 
 
 
@@ -69,6 +85,7 @@
 .regimes#animaux {top: 5%; right: 15%;}
 
 .respiration#animaux {top: 5%; left: 5%;}
+.respiration#s-locomoteur {bottom: 8%; right: 40%;}
 
 .digestion#animaux {top: 5%; right: 5%;}
 
