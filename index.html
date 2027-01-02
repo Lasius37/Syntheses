@@ -5,6 +5,13 @@ bg: main.jpg
 type: index
 ---
 
+<section class="download">
+    <p>Télécharger le document à imprimer</p>
+    <a class="menu" href="{{ '/assets/documents/syntheses-a-imprimer.pdf' | relative_url }}" download>
+        <i class="bi bi-download"></i>
+    </a>
+</section>
+
 <section class="grid">
     <a class="zone" href="{{ '/pages/classification.html' | relative_url }}" data-tooltip="La classification des êtres vivants">
         <img src="{{ '/assets/images/parts/classification.png' | relative_url }}" alt="">
@@ -32,5 +39,12 @@ type: index
     </a>
     <a class="zone" href="{{ '/pages/risques.html' | relative_url }}" data-tooltip="La gestion des risques naturels">
         <img src="{{ '/assets/images/parts/risques.png' | relative_url }}" alt="">
+    </a>
+</section>
+
+<section class="download">
+    <p>Télécharger le document à compléter</p>
+    <a class="menu" href="{{ '/assets/documents/syntheses-a-completer.pdf' | relative_url }}" download>
+        <i class="bi bi-download"></i>
     </a>
 </section>

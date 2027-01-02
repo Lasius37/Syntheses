@@ -6,7 +6,6 @@ header nav {
     background-color: var(--color-2);
     font-size: 1.8rem;
     padding: 0.5vw 2vw;
-    border-top-right-radius: 0.5vw;
     border-bottom-right-radius: 0.5vw;
     top: 50%;
     left: 0;
@@ -84,15 +83,6 @@ img {
     line-height: 1.5rem;
     text-indent: 1rem;
     text-align: justify;
-}
-
-[data-tooltip]::after {
-    content: attr(data-tooltip);
-    position: absolute;
-    top: 0;
-    left: 50%;
-    transform: translate(-50%, -110%);
-    min-width: 250px;
 }
 
 @media screen and (aspect-ratio < 1/1) {

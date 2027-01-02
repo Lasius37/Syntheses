@@ -7,6 +7,16 @@ h1 {
     margin: 0 0 2vw 0;
 }
 
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    box-sizing: border-box;
+}
+
 .grid {
     width: min(95vw, calc(80vh * 297 / 210));
     aspect-ratio: 297 / 210;
@@ -15,9 +25,55 @@ h1 {
     background-color: white;
     display: grid;
     grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr;
+    border-radius: 0.5vw;
 }
 
 .grid img {
     display: block;
     width: 100%;
+}
+
+.download {
+    background-color: var(--color-2);
+    border-radius: 0.5vw;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1vw;
+    padding: 0.5vw;
+}
+
+.download * {
+    margin: 0;
+    text-align: center;
+    line-height: 1.5rem;
+}
+
+.download .menu {
+    padding: 0.3vw 0.2vw;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (aspect-ratio < 1/1) {
+    main {
+        flex-direction: column;
+    }
+
+    main > section {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .grid {
+        order: -1;
+    }
+
+    .download {
+        flex-direction: row;
+    }
 }

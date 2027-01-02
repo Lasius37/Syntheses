@@ -53,6 +53,14 @@ body {
     visibility: visible;
 }
 
+.btn[data-tooltip]::after {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -110%);
+    min-width: 250px;
+}
+
 button {
     background: none;
     border: none;
